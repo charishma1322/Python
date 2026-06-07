@@ -1,0 +1,11 @@
+str="    StrInGs iN PyThoN"
+print(str.capitalize())
+print(str.casefold())
+print(str.center(40,"*"))
+print(str.count('N'))
+print(str.encode())
+print(str.endswith('N'))
+print(str.endswith('S'))
+print(str.expandtabs(4))
+print(str.find('iN'))
+print(str.format())

@@ -1,0 +1,15 @@
+a=[1,2,35,6,8,6,5,8,99,0,66]
+a.append(5)
+print(a)
+a.insert(2,85)
+print(a)
+a.remove(2)
+print(a)
+a.pop(0)
+print(a)
+a.pop(3)
+print(a)
+a[7]=85
+print(a)
+a.count(5)
+print(a)

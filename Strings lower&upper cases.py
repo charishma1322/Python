@@ -1,0 +1,7 @@
+print("abc".islower())
+print("abc".isupper())
+print("ABC".islower())
+print("ABC".isupper())
+print("abc".upper())
+print("pyTHON".upper())
+print("pyTHON".lower())

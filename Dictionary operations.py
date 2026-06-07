@@ -1,0 +1,16 @@
+Std={
+    101:'Scott',102:'Miller',103:'Adams',104:'James',105:'David'
+}
+print(Std.values())
+print(Std.keys())
+print(Std.get(101))
+print(Std.get(105))
+print(Std.items())
+Std.update({105:'Jhon'})
+print(Std)
+Std.pop(103,'Adams')
+print(Std)
+Std.popitem()
+print(Std)
+Std.setdefault(107,'Null')
+print(Std)
